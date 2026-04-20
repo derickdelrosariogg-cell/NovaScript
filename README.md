@@ -1,0 +1,2 @@
+# NovaScript
+Lua script project
